@@ -1,0 +1,16 @@
+{
+  "name": "first-elm-task",
+  "version": "1.0.0",
+  "description": "Node.js + Express backend with clean service-based architecture",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": ["express", "nodejs", "api", "rest"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
